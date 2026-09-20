@@ -33,9 +33,9 @@
     "@11ty/eleventy-plugin-bundle": "^3.0.7",
     "@11ty/eleventy-plugin-inclusive-language": "^1.0.3",
     "@11ty/eleventy-plugin-syntaxhighlight": "^5.0.2",
-    "@biomejs/biome": "^2.5.13",
+    "@biomejs/biome": "^2.5.14",
     "clean-css": "^5.3.3",
-    "lefthook": "^2.1.12",
+    "lefthook": "^2.1.14",
     "terser": "^5.51.2"
   }
 }
