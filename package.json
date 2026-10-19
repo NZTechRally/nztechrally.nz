@@ -24,7 +24,7 @@
   },
   "homepage": "https://github.com/NZTechRally/nztechrally#readme",
   "dependencies": {
-    "@11ty/eleventy": "^3.1.6",
+    "@11ty/eleventy": "^3.1.7",
     "luxon": "^3.7.2",
     "node-fetch": "^3.3.2"
   },
@@ -35,7 +35,7 @@
     "@11ty/eleventy-plugin-syntaxhighlight": "^5.0.2",
     "@biomejs/biome": "^2.5.15",
     "clean-css": "^5.3.3",
-    "lefthook": "^2.1.16",
+    "lefthook": "^2.2.2",
     "terser": "^5.51.2"
   }
 }
