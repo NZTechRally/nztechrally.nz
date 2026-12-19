@@ -87,3 +87,8 @@ Desktop.ini
 **/jsconfig.json
 # Local Netlify folder
 .netlify
+
+# This project uses pnpm (see "packageManager" in package.json). An npm lockfile
+# here would be a second, drifting dependency graph, so it is ignored rather
+# than left to be committed by accident.
+package-lock.json

@@ -2,6 +2,7 @@
   "name": "nztechrally",
   "version": "2.1.1",
   "description": "Version control for nztechrally.nz",
+  "packageManager": "pnpm@12.30.1",
   "main": "index.js",
   "scripts": {
     "preinstall": "npx only-allow pnpm",
