@@ -245,7 +245,7 @@ importers:
         specifier: ^5.0.2
         version: 5.0.2
       '@biomejs/biome':
-        specifier: ^2.5.15
+        specifier: ~2.5.15
         version: 2.5.15
       clean-css:
         specifier: ^5.3.3
